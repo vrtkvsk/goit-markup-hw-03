@@ -1,0 +1,47 @@
+.web {
+    color: #4D5AE5;
+}
+.main-title-header {
+    font-family: "Raleway", sans-serif;
+    font-weight: 700;
+    font-size: 18px;
+    color: inherit;
+    line-height: 1.33333;
+    letter-spacing: 0.03em;
+    text-transform: uppercase;
+    text-decoration: none;
+}
+.main-title-header:hover,
+.main-title-header:focus {
+    color: #404bbf;
+}
+.navi-list li a {
+    font-family: "Roboto", sans-serif;
+    font-weight: 500;
+    font-size: 16px;
+    color: #2E2F42;
+    line-height: 1.5;
+    letter-spacing: 0.02em;
+    text-decoration: none;
+    text-decoration: none;
+    color: inherit;
+}
+.navi-list li a:hover,
+.navi-list li a:focus {
+    color: #404bbf;
+}
+   
+.contact-list li a {
+    font-weight: 400;
+    font-style: normal;
+    font-size: 16px;
+    line-height: 1.5;
+    letter-spacing: 0.02em;
+    color: #434455;
+    text-decoration: none;
+    text-align: inherit;
+}
+.contact-list li a:hover,
+.contact-list li a:focus {
+    color: #404bbf;
+}
