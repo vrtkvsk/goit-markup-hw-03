@@ -1,24 +1,44 @@
 .section-team {
     background-color: #f4f4fd;
+    width: 1440px;
+    padding: 120px 141px;
 }
-.section-team h2 {
+.section-team-container {
+    width: 1158px;
+    padding: 0 15px;
+}
+
+.section-team-title {
     font-weight: 700;
     font-size: 36px;
     line-height: 1.11111;
     letter-spacing: 0.02em;
     text-align: center;
+    margin: 0 498px 72px 498px;
+    white-space: nowrap;
 }
-.section-team li {
+.section-team-list {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+}
+
+.team-list-item {
     background-color: #fff;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    width: calc((100%-72px)/4);
 }
-.section-team h3 {
+.team-member-name {
     font-weight: 500;
     font-size: 20px;
     line-height: 1.2;
     letter-spacing: 0.02em;
     text-align: center;
+
 }
-.section-team p {
+.team-member-role {
     font-weight: 400;
     font-size: 16px;
     line-height: 1.5;

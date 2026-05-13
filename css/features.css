@@ -1,19 +1,51 @@
-.section-features h2 {
+.section-features {
+    width: 1440px;
+
+}
+
+.features-section-title {
     font-weight: 700;
     font-size: 36px;
     line-height: 1.11111;
     letter-spacing: 0.02em;
+    margin: 60px 615px 20px 615px;
+    white-space: nowrap;
+    
 }
-.section-features h3 {
+
+.features-container {
+    width: 1158px;
+    padding-left: 15px;
+    padding-right: 15px;
+    margin: 0 141px 120px 141px;
+}
+
+.features-section-list {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    gap: 24px;
+
+}
+.features-list-item {
+    display: flex;
+    flex-direction: column;
+    width: ((100%-72px)/4);
+    gap: 8px;
+}
+
+.features-list-title {
     font-weight: 500;
     font-size: 20px;
     line-height: 1.2;
     letter-spacing: 0.02em;
 }
-.section-features p {
+
+.features-list-text {
     font-weight: 400;
     font-size: 16px;
     line-height: 1.5;
     letter-spacing: 0.02em;
     color: #434455;
 }
+
