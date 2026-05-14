@@ -27,7 +27,7 @@
     background-color: #fff;
     display: flex;
     flex-direction: column;
-    align-items: flex-start;
+    align-items: center;
     width: calc((100%-72px)/4);
 }
 .team-member-name {
@@ -45,4 +45,12 @@
     letter-spacing: 0.02em;
     color: #434455;
     text-align: center;
+}
+
+.team-member-name {
+    margin: 32px 16px 8px 16px;
+}
+
+.team-member-role {
+    margin-bottom: 32px;
 }
