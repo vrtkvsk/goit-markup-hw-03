@@ -46,14 +46,13 @@
 }
 
 .header-space {
-    width: 1440px;
-    padding: 0 141px;
+
 }
 .header-container {
-    padding: 0 15px;
     display: flex;
     justify-content: space-between;
     align-items: baseline;
+    border-bottom: 1px solid #e7e9fc;
 }
 
 .navi-list {

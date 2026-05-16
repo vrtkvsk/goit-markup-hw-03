@@ -1,11 +1,9 @@
 .section-team {
     background-color: #f4f4fd;
-    width: 1440px;
-    padding: 120px 141px;
+
 }
 .section-team-container {
-    width: 1158px;
-    padding: 0 15px;
+    max-width: 1158px;
 }
 
 .section-team-title {
