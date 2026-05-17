@@ -50,14 +50,12 @@
 }
 .header-container {
     display: flex;
-    justify-content: space-between;
     align-items: baseline;
-    gap: 76px;
 }
 
 .navi-list {
-    flex-grow: 1;
-    gap: 76px;
+    margin-left: 76px;
+    margin-right: 340px;
 }
 .navi-list ul {
     display: flex;
