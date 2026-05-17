@@ -23,14 +23,13 @@
 .features-section-list {
     display: flex;
     flex-direction: row;
-    justify-content: space-between;
     gap: 24px;
 
 }
 .features-list-item {
     display: flex;
     flex-direction: column;
-    width: calc((100%-72px)/4);
+    width: calc((100% - 72px) / 4);
     gap: 8px;
 }
 

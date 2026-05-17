@@ -52,11 +52,12 @@
     display: flex;
     justify-content: space-between;
     align-items: baseline;
+    gap: 76px;
 }
 
 .navi-list {
     flex-grow: 1;
-    padding-left: 76px;
+    gap: 76px;
 }
 .navi-list ul {
     display: flex;
