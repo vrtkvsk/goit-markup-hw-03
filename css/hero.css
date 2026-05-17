@@ -32,10 +32,8 @@
     color: #fff;
     
     border-radius: 4px;
+    border: none;
     padding: 16px 32px;
-    width: 169px;
-    height: 56px;
-    max-width: 169px;
     white-space: nowrap;
 }
 .order-button:hover,

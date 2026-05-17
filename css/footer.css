@@ -1,6 +1,7 @@
 .page-footer {
     background-color: #2e2f42;
-    padding: 100px 141px;
+    padding-top: 100px;
+    padding-bottom: 100px;
 }
 
 .web {
@@ -25,8 +26,6 @@
 .main-title-footer,
 .footer-text {
     box-sizing: border-box;
-    width: 264px;
-    height: 112px;
     max-width: 264px;
 }
 
